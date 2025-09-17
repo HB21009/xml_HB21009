@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía de Laboratorio 31 - XML</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            margin: 0;
+            padding: 2em;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: #fff;
+            padding: 20px 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        h1,
+        h2 {
+            color: #0056b3;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        .file-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 0;
+        }
+
+        .file-group {
+            background: #f9f9f9;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            padding: 15px;
+        }
+
+        .file-group h3 {
+            margin-top: 0;
+            color: #333;
+        }
+
+        .file-group ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .file-group li {
+            margin: 8px 0;
+        }
+
+        .file-group a {
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .xml-link {
+            color: #D83B01;
+        }
+
+        .json-link {
+            color: #007BFF;
+        }
+
+        .css-link {
+            color: #1E90FF;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            margin-top: 30px;
+        }
+
+        footer {
+            margin-top: 30px;
+            text-align: center;
+            color: #777;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Guía 31: Documentos XML, JSON y CSS</h1>
+            <p><strong>Estudiante:</strong> Roman Mauricio Hernández Beltrán</p>
+            <p><strong>Carnet:</strong> HB21009</p>
+        </header>
+
+        <main>
+            <h2>Archivos del Proyecto</h2>
+            <div class="file-list">
+                <div class="file-group">
+                    <h3>Ejemplo 1</h3>
+                    <ul>
+                        <li><a href="HB21009-ejemplo1.xml" target="_blank" class="xml-link">Ver XML</a></li>
+                        <li><a href="HB21009-ejemplo1.json" target="_blank" class="json-link">Ver JSON</a></li>
+                        <li><a href="HB21009-ejemplo1.css" target="_blank" class="css-link">Ver CSS</a></li>
+                    </ul>
+                </div>
+                <div class="file-group">
+                    <h3>Ejercicio 1a</h3>
+                    <ul>
+                        <li><a href="HB21009-ejercicio1a.xml" target="_blank" class="xml-link">Ver XML</a></li>
+                        <li><a href="HB21009-ejercicio1a.json" target="_blank" class="json-link">Ver JSON</a></li>
+                        <li><a href="HB21009-ejercicio1a.css" target="_blank" class="css-link">Ver CSS</a></li>
+                    </ul>
+                </div>
+                <div class="file-group">
+                    <h3>Ejercicio 1b</h3>
+                    <ul>
+                        <li><a href="HB21009-ejercicio1b.xml" target="_blank" class="xml-link">Ver XML</a></li>
+                        <li><a href="HB21009-ejercicio1b.json" target="_blank" class="json-link">Ver JSON</a></li>
+                        <li><a href="HB21009-ejercicio1b.css" target="_blank" class="css-link">Ver CSS</a></li>
+                    </ul>
+                </div>
+                <div class="file-group">
+                    <h3>Ejemplo 2</h3>
+                    <ul>
+                        <li><a href="HB21009-ejemplo2.xml" target="_blank" class="xml-link">Ver XML</a></li>
+                        <li><a href="HB21009-ejemplo2.json" target="_blank" class="json-link">Ver JSON</a></li>
+                        <li><a href="HB21009-ejemplo2.css" target="_blank" class="css-link">Ver CSS</a></li>
+                    </ul>
+                </div>
+                <div class="file-group">
+                    <h3>Ejercicio 2a</h3>
+                    <ul>
+                        <li><a href="HB21009-ejercicio2a.xml" target="_blank" class="xml-link">Ver XML</a></li>
+                        <li><a href="HB21009-ejercicio2a.json" target="_blank" class="json-link">Ver JSON</a></li>
+                        <li><a href="HB21009-ejercicio2a.css" target="_blank" class="css-link">Ver CSS</a></li>
+                    </ul>
+                </div>
+                <div class="file-group">
+                    <h3>Ejercicio 2b</h3>
+                    <ul>
+                        <li><a href="HB21009-ejercicio2b.xml" target="_blank" class="xml-link">Ver XML</a></li>
+                        <li><a href="HB21009-ejercicio2b.json" target="_blank" class="json-link">Ver JSON</a></li>
+                        <li><a href="HB21009-ejercicio2b.css" target="_blank" class="css-link">Ver CSS</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <section>
+                <h2>Preguntas y Respuestas</h2>
+                <p><strong>1. ¿Qué significa que un XML sea bien formado?</strong><br>
+                Que cumple todas las reglas básicas de sintaxis: etiquetas bien cerradas, anidamiento correcto, un único elemento raíz y atributos entre comillas.</p>
+
+                <p><strong>2. ¿Cuál es la diferencia entre atributos y elementos?</strong><br>
+                Los elementos son ideales para contener información principal, mientras que los atributos describen características adicionales del mismo.</p>
+
+                <p><strong>3. ¿Por qué es útil convertir XML a JSON?</strong><br>
+                Porque JSON es el formato más usado en aplicaciones web y APIs modernas, facilitando la integración y el consumo de datos.</p>
+
+                <p><strong>4. ¿Qué aporta aplicar CSS a XML?</strong><br>
+                Permite visualizar los datos con mejor presentación en el navegador, haciéndolos más claros y comprensibles.</p>
+            </section>
+
+            <section>
+                <h2>Conclusiones</h2>
+                <ul>
+                    <li>El XML bien formado garantiza la correcta interpretación de los datos en cualquier herramienta.</li>
+                    <li>La práctica permitió comprender mejor el uso de atributos y elementos según el contexto.</li>
+                    <li>La conversión a JSON mostró cómo representar la misma información en un formato más práctico para la web.</li>
+                    <li>Aplicar CSS sobre XML mejora la presentación y la legibilidad sin necesidad de transformaciones complejas.</li>
+                    <li>Publicar el trabajo en GitHub Pages permitió integrar conocimientos de desarrollo y despliegue web.</li>
+                </ul>
+            </section>
+        </main>
+
+        <footer>
+            <p>Técnicas de Programación para Internet - Universidad de El Salvador</p>
+        </footer>
+    </div>
+</body>
+
+</html>

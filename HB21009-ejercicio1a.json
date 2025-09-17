@@ -1,0 +1,25 @@
+{
+  "fichero": {
+    "ficha": [
+      {
+        "nombre": "Antonio",
+        "apellido": "Barbero",
+        "direccion": "Calle de Los Andes, 45"
+      },
+      {
+        "nombre": "Roman Mauricio",
+        "apellido": "Hernandez Beltran",
+        "direccion": "Urb. El Limon, Soyapango, San Salvador",
+        "telefonos": {
+          "telefono": [
+            "1234-8765",
+            "5678-3214"
+          ]
+        },
+        "email": "hb21009@ues.edu.sv",
+        "website": ""
+      }
+    ],
+    "enlace-a-index": "Volver al Inicio"
+  }
+}

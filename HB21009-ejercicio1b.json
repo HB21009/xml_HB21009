@@ -1,0 +1,39 @@
+{
+  "fichero": {
+    "ficha": [
+      {
+        "nombre": "Antonio",
+        "apellido": "Barbero",
+        "direccion": "Calle de Los Andes, 45"
+      },
+      {
+        "nombre": "Roman Mauricio",
+        "apellido": "Hernandez Beltran",
+        "direccion": "Urb. El Limon, Soyapango, San Salvador",
+        "telefonos": {
+          "telefono": [
+            "1234-8765",
+            "5678-3214"
+          ]
+        },
+        "email": "hb21009@ues.edu.sv",
+        "website": ""
+      },
+      {
+        "nombre": "Alejandra Abigail",
+        "apellido": "Guardado Gonzalez",
+        "direccion": "Residencial Open Season, Bloque. B, #10",
+        "telefonos": {
+          "telefono": "1234-1234"
+        },
+        "email": "aleja.guardado@correo.net",
+        "documentacion": {
+          "dui": "01234567-8",
+          "isss": 987654321,
+          "afp": "Confia"
+        }
+      }
+    ],
+    "enlace-a-index": "Volver al Inicio"
+  }
+}
